@@ -1,4 +1,4 @@
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 ## 🔄 End-to-End Data Analytics & Automation Flow
 
